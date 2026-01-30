@@ -13,6 +13,12 @@ It focuses on meaning, structure, and accessibility — without using any CSS or
 
 ## 🔍 Viewing & Evaluation
 
+🔹 Live Preview
+
+Open the resume directly in your browser:
+https://deveshsharma108.github.io/htmlAssignment/
+(deployed on github pages)
+
 ### 🔹 Source Code
 
 The full HTML source is available in this repository.
